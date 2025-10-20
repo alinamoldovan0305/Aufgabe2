@@ -39,5 +39,22 @@ public class aufgabe2 {
         }
         return sum;
     }
+    //Es gibt ein Array mit n positiven Zahlen. Finden Sie die minimale Summe von n- 1 Zahlen.
+    public static int minimalesumme(int [] zahlen){
+        int max=maximum(zahlen);
+        boolean ignore=false;
+        int sum=0;
+
+        for(int i=0; i<zahlen.length; i++){
+            if(zahlen[i]==max && !ignore){
+                ignore=true;
+            }
+            else {
+                sum+=zahlen[i];
+            }
+
+        }
+        return sum;
+    }
 
 }
