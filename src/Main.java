@@ -16,6 +16,7 @@ public class Main {
         System.out.println("Maximum diser Zahlen ist: "+aufgabe2.maximum(zahlen));
         //2-ter Unterpunkt
         System.out.println("Minimum diser Zahlen ist: "+aufgabe2.minimum(zahlen));
-
+        //3-ter Unterpunkt
+        System.out.println("Maximale Summe von n- 1 Zahlen ist :"+aufgabe2.maximalesumme(zahlen));
     }
 }

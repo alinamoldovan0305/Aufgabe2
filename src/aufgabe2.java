@@ -21,4 +21,23 @@ public class aufgabe2 {
         }
         return min;
     }
+
+    //Es gibt ein Array mit n positiven Zahlen. Finden Sie die maximale Summe von n- 1 Zahlen.
+    public static int maximalesumme(int [] zahlen){
+        int min=minimum(zahlen);
+        boolean ignore=false;
+        int sum=0;
+
+        for(int i=0; i<zahlen.length; i++){
+            if(zahlen[i]==min && !ignore){
+                ignore=true;
+            }
+            else {
+                sum+=zahlen[i];
+            }
+
+        }
+        return sum;
+    }
+
 }
